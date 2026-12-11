@@ -7,4 +7,11 @@
     <integer-array name="non_removable_euicc_slots">
         <item>1</item>
     </integer-array>
+
+    <!-- Supported eUICC RAT capabilities matching stock Japanese firmware -->
+    <string-array name="config_telephonyEuiccDeviceCapabilities" translatable="false">
+        <item>gsm,8</item>
+        <item>utran,9</item>
+        <item>eutran,15</item>
+    </string-array>
 </resources>

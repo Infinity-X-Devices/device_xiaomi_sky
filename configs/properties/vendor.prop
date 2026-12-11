@@ -203,6 +203,7 @@ ro.vendor.all_modes.colorpick_adjust=true
 ro.config.avoid_gfx_accel=true
 vendor.gralloc.disable_ubwc=0
 debug.sdm.support_writeback=0
+debug.disable_screen_decorations=1
 
 # HWUI
 debug.hwui.use_hint_manager=true
